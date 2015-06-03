@@ -1,2 +1,3 @@
-Wheel-indicator – plugin that emulates touchstart when working with inertial input devices.
-Inertial input device is a device such as touchscreens, trackpads, magic mouse, etc.
+# Wheel-indicator – plugin that emulates "touchstart" event when working with inertial input devices.
+
+Inertial input device is a device such as touchscreens, trackpads, magic mouse, etc. Trackpad and magic mouse resemble the touchscreen of mobile devices, i.e. continue to generate events after the user has completed the gesture. But unlike them we have no native touchstart event. All we have is the event object of "wheel"-event. "Touchstart" is often necessary to comfortably implement the so-called fullpage-sites where when scrolling there is a transition between screens.
